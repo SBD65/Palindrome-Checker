@@ -1,53 +1,38 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.1">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome Checker</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="en"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Palindrome Checker&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="styles.css"&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body class=""&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class=""&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="title"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;P&lt;/span&gt;&lt;span&gt;A&lt;/span&gt;&lt;span&gt;L&lt;/span&gt;&lt;span&gt;I&lt;/span&gt;&lt;span&gt;N&lt;/span&gt;&lt;span&gt;D&lt;/span&gt;&lt;span&gt;R&lt;/span&gt;&lt;span&gt;O&lt;/span&gt;&lt;span&gt;M&lt;/span&gt;&lt;span&gt;E&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;~&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;C&lt;/span&gt;&lt;span&gt;H&lt;/span&gt;&lt;span&gt;E&lt;/span&gt;&lt;span&gt;C&lt;/span&gt;&lt;span&gt;K&lt;/span&gt;&lt;span&gt;E&lt;/span&gt;&lt;span&gt;R&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/h1&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class=""&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;label&gt;Polindrom oldugunu düşündüğünüz cümleyi giriniz:<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;input<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>type="text"<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>id="text-input"<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                    </span>class="w"</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>placeholder="Buraya yaziyi girin"</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>id="check-btn"</p>
-<p class="p1"><span class="Apple-converted-space">                </span>class=""</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>Kontrol Et</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="result" class=""&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="script.js"&gt;&lt;/script&gt;<span class="Apple-converted-space"> </span></p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+
+    <main>
+        <h1 class="title">
+            <span>P</span><span>A</span><span>L</span><span>I</span><span>N</span><span>D</span><span>R</span><span>O</span><span>M</span><span>E</span>
+            <span>~</span>
+            <span>C</span><span>H</span><span>E</span><span>C</span><span>K</span><span>E</span><span>R</span>
+        </h1>
+        
+        <div class="input-area">
+            <label>Polindrom oldugunu düşündüğünüz cümleyi giriniz:
+                <input
+                    type="text"
+                    id="text-input"
+                    placeholder="Buraya yaziyi girin"
+                >
+            </label>
+            <button
+                id="check-btn"
+            >
+                Kontrol Et
+            </button>
+        </div>
+        
+        <div id="result"></div>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
